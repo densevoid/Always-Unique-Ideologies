@@ -1,0 +1,8 @@
+D:\Programming\Rimworld\AlwaysUniqueIdeologies\Source\Assemblies\AlwaysUniqueIdeologies.dll
+D:\Programming\Rimworld\AlwaysUniqueIdeologies\Source\AlwaysUniqueIdeologies\obj\Debug\AlwaysUniqueIdeologies.csproj.AssemblyReference.cache
+D:\Programming\Rimworld\AlwaysUniqueIdeologies\Source\AlwaysUniqueIdeologies\obj\Debug\AlwaysUniqueIdeologies.csproj.CoreCompileInputs.cache
+D:\Programming\Rimworld\AlwaysUniqueIdeologies\Source\AlwaysUniqueIdeologies\obj\Debug\AlwaysUniqueIdeologies.dll
+D:\Programming\Rimworld\AlwaysUniqueIdeologies\Assemblies\AlwaysUniqueIdeologies.dll
+D:\Programming\Rimworld\AlwaysUniqueIdeologies\Source\obj\Debug\AlwaysUniqueIdeologies.csproj.AssemblyReference.cache
+D:\Programming\Rimworld\AlwaysUniqueIdeologies\Source\obj\Debug\AlwaysUniqueIdeologies.csproj.CoreCompileInputs.cache
+D:\Programming\Rimworld\AlwaysUniqueIdeologies\Source\obj\Debug\AlwaysUniqueIdeologies.dll
