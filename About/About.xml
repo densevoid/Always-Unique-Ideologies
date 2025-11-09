@@ -19,5 +19,5 @@
 		</li>
 	</modDependencies>
 	<packageId>densevoid.alwaysuniqideo</packageId>
-	<description>Each independent faction, including work sites and beggars, has its own unique ideology.</description>
+	<description>Each independent faction, including work sites and beggars, has its own unique ideology. In the mod settings, you can increase the maximum number of possible memes for new ideologies.</description>
 </ModMetaData>
